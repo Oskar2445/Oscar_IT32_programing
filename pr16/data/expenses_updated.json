@@ -1,0 +1,98 @@
+[
+  {
+    "date": "2026-09-01",
+    "category": "food",
+    "amount": 120.5,
+    "comment": "groceries"
+  },
+  {
+    "date": "2026-09-02",
+    "category": "transport",
+    "amount": 35.0,
+    "comment": "bus"
+  },
+  {
+    "date": "2026-09-03",
+    "category": "food",
+    "amount": 85.5,
+    "comment": "lunch"
+  },
+  {
+    "date": "2026-09-04",
+    "category": "health",
+    "amount": 250.0,
+    "comment": "medicine"
+  },
+  {
+    "date": "2026-09-05",
+    "category": "entertainment",
+    "amount": 180.0,
+    "comment": "cinema"
+  },
+  {
+    "date": "2026-09-06",
+    "category": "transport",
+    "amount": 50.0,
+    "comment": "taxi"
+  },
+  {
+    "date": "2026-09-07",
+    "category": "food",
+    "amount": 64.0,
+    "comment": "coffee"
+  },
+  {
+    "date": "2026-09-08",
+    "category": "education",
+    "amount": 300.0,
+    "comment": "books"
+  },
+  {
+    "date": "2026-09-09",
+    "category": "food",
+    "amount": 210.0,
+    "comment": "groceries"
+  },
+  {
+    "date": "2026-09-10",
+    "category": "transport",
+    "amount": 35.0,
+    "comment": "bus"
+  },
+  {
+    "date": "2026-09-11",
+    "category": "entertainment",
+    "amount": 120.0,
+    "comment": "game"
+  },
+  {
+    "date": "2026-09-12",
+    "category": "health",
+    "amount": 150.0,
+    "comment": "doctor"
+  },
+  {
+    "date": "2026-09-13",
+    "category": "food",
+    "amount": 95.5,
+    "comment": "dinner"
+  },
+  {
+    "date": "2026-09-14",
+    "category": "education",
+    "amount": 200.0,
+    "comment": "course"
+  },
+  {
+    "date": "2026-09-15",
+    "category": "transport",
+    "amount": 40.0,
+    "comment": "bus"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "food",
+    "amount": 50.0,
+    "comment": "new expense"
+  }
+]
